@@ -55,9 +55,9 @@
 <p align="center">
   <a href="https://github.com/m-bonanno/scia">
     <img
-      src="https://raw.githubusercontent.com/m-bonanno/scia/develop/docs/design/downloads-in-progress.png"
+      src="https://raw.githubusercontent.com/m-bonanno/scia/develop/docs/design/social-preview.png"
       width="720"
-      alt="Scia with a few downloads in progress"
+      alt="Scia, a download manager for Windows and Linux"
     />
   </a>
 </p>
