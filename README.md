@@ -55,14 +55,14 @@
 <p align="center">
   <a href="https://github.com/m-bonanno/scia">
     <img
-      src="https://raw.githubusercontent.com/m-bonanno/scia/develop/docs/design/downloads-in-progress.png"
+      src="https://raw.githubusercontent.com/m-bonanno/scia/develop/docs/design/social-preview.png"
       width="720"
-      alt="Scia with a few downloads in progress"
+      alt="Scia, a download manager for Windows and Linux"
     />
   </a>
 </p>
 
-**[Scia](https://github.com/m-bonanno/scia)** is a free, open-source download manager for Windows: paste a link, it fetches it over several connections, resumes it if it breaks, and asks nothing else of you. No ads, no tracking, nothing collected. 🔒
+**[Scia](https://github.com/m-bonanno/scia)** is a free, open-source download manager for Windows and Linux: paste a link, it fetches it over several connections, resumes it if it breaks, and asks nothing else of you. No ads, no tracking, nothing collected. 🔒
 
 Electron · Node · React · TypeScript, built test-first, with every change reviewed before it ships.
 
@@ -145,7 +145,7 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
 
 ## 🚀 Currently Working On
 
-- ⬇️ [Scia](https://github.com/m-bonanno/scia), an open-source download manager for Windows, on its way to v1.0.0
+- ⬇️ [Scia](https://github.com/m-bonanno/scia), an open-source download manager for Windows and Linux, on its way to v1.0.0
 - Backend services with TypeScript, NestJS and PostgreSQL
 - Docker-based deployment infrastructure
 - CI/CD automation and developer experience
