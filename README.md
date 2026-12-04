@@ -89,6 +89,33 @@ Electron · Node · React · TypeScript, built test-first, with every change rev
 
 ---
 
+## 📡 Featured project: Job Radar
+
+<p align="center">
+  <a href="https://github.com/m-bonanno/job-radar">
+    <img
+      src="https://raw.githubusercontent.com/m-bonanno/job-radar/main/docs/screenshots/social-preview.png"
+      width="720"
+      alt="Job Radar: job postings compared with your CV by an AI on your own computer"
+    />
+  </a>
+</p>
+
+**[Job Radar](https://github.com/m-bonanno/job-radar)** sends job alerts to people looking for work in Italy: an AI on your own computer compares new job postings with your CV, says how well each one fits and why, and sends the best ones to Telegram. The CV stays on the computer, and there is no telemetry. 🔒
+
+Node · Fastify · React · TypeScript · SQLite · llama.cpp, self-hosted with Docker, with every change reviewed and tested before it ships.
+
+<p align="center">
+  <a href="https://github.com/m-bonanno/job-radar/releases">
+    <img
+      src="https://img.shields.io/github/v/release/m-bonanno/job-radar?style=for-the-badge&label=release"
+      alt="Latest Job Radar release"
+    />
+  </a>
+</p>
+
+---
+
 ## 👨‍💻 About Me
 
 With over 8 years in the software industry, I've built deep, hands-on experience across the stack — from back-end development to infrastructure and DevOps. I thrive on optimizing development workflows and bridging the gap between code and operations to create smoother, smarter systems. ⚙️
@@ -146,6 +173,7 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
 ## 🚀 Currently Working On
 
 - ⬇️ [Scia](https://github.com/m-bonanno/scia), an open-source download manager for Windows and Linux, on its way to v1.0.0
+- 📡 [Job Radar](https://github.com/m-bonanno/job-radar), job alerts for Italy with a local AI, on its way to an app you install with a double click
 - Backend services with TypeScript, NestJS and PostgreSQL
 - Docker-based deployment infrastructure
 - CI/CD automation and developer experience
