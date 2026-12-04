@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
   <title id="title">m-bonanno's contributions in the last 31 days</title>
-  <desc id="desc">1727 contributions from 2026-11-04 to 2026-12-04, 191 on the busiest day</desc>
+  <desc id="desc">1734 contributions from 2026-11-04 to 2026-12-04, 191 on the busiest day</desc>
   <style>
     .title { font: 600 22px 'Segoe UI', Ubuntu, sans-serif; fill: #70a5fd; }
     .axis { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #38bdae; }
@@ -24,8 +24,8 @@
   <text x="58" y="131.5" text-anchor="end" class="axis">150</text>
   <line x1="70" x2="970" y1="70" y2="70" stroke="#414868" stroke-width="1" stroke-dasharray="4 4"/>
   <text x="58" y="74" text-anchor="end" class="axis">200</text>
-  <path d="M70,275.9 L100,220.7 L130,257.5 L160,300 L190,293.1 L220,246 L250,235.6 L280,250.6 L310,237.9 L340,168.9 L370,244.8 L400,156.3 L430,267.8 L460,281.6 L490,300 L520,237.9 L550,170.1 L580,185 L610,267.8 L640,181.6 L670,223 L700,269 L730,235.6 L760,279.3 L790,300 L820,300 L850,267.8 L880,80.4 L910,128.7 L940,209.2 L970,242.5 L970,300 L70,300 Z" fill="url(#fill)"/>
-  <path d="M70,275.9 L100,220.7 L130,257.5 L160,300 L190,293.1 L220,246 L250,235.6 L280,250.6 L310,237.9 L340,168.9 L370,244.8 L400,156.3 L430,267.8 L460,281.6 L490,300 L520,237.9 L550,170.1 L580,185 L610,267.8 L640,181.6 L670,223 L700,269 L730,235.6 L760,279.3 L790,300 L820,300 L850,267.8 L880,80.4 L910,128.7 L940,209.2 L970,242.5" fill="none" stroke="#70a5fd" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M70,275.9 L100,220.7 L130,257.5 L160,300 L190,293.1 L220,246 L250,235.6 L280,250.6 L310,237.9 L340,168.9 L370,244.8 L400,156.3 L430,267.8 L460,281.6 L490,300 L520,237.9 L550,170.1 L580,185 L610,267.8 L640,181.6 L670,223 L700,269 L730,235.6 L760,279.3 L790,300 L820,300 L850,267.8 L880,80.4 L910,128.7 L940,209.2 L970,234.5 L970,300 L70,300 Z" fill="url(#fill)"/>
+  <path d="M70,275.9 L100,220.7 L130,257.5 L160,300 L190,293.1 L220,246 L250,235.6 L280,250.6 L310,237.9 L340,168.9 L370,244.8 L400,156.3 L430,267.8 L460,281.6 L490,300 L520,237.9 L550,170.1 L580,185 L610,267.8 L640,181.6 L670,223 L700,269 L730,235.6 L760,279.3 L790,300 L820,300 L850,267.8 L880,80.4 L910,128.7 L940,209.2 L970,234.5" fill="none" stroke="#70a5fd" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="70" cy="275.9" r="3.5" fill="#bf91f3"><title>2026-11-04: 21</title></circle>
   <circle cx="100" cy="220.7" r="3.5" fill="#bf91f3"><title>2026-11-05: 69</title></circle>
   <circle cx="130" cy="257.5" r="3.5" fill="#bf91f3"><title>2026-11-06: 37</title></circle>
@@ -56,7 +56,7 @@
   <circle cx="880" cy="80.4" r="3.5" fill="#bf91f3"><title>2026-12-01: 191</title></circle>
   <circle cx="910" cy="128.7" r="3.5" fill="#bf91f3"><title>2026-12-02: 149</title></circle>
   <circle cx="940" cy="209.2" r="3.5" fill="#bf91f3"><title>2026-12-03: 79</title></circle>
-  <circle cx="970" cy="242.5" r="3.5" fill="#bf91f3"><title>2026-12-04: 50</title></circle>
+  <circle cx="970" cy="234.5" r="3.5" fill="#bf91f3"><title>2026-12-04: 57</title></circle>
   <text x="70" y="322" text-anchor="middle" class="axis">4</text>
   <text x="100" y="322" text-anchor="middle" class="axis">5</text>
   <text x="130" y="322" text-anchor="middle" class="axis">6</text>
