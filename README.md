@@ -167,7 +167,7 @@ Also Laravel Horizon for queues
 ### Frontend, when the project needs it
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,react,vue,electron" alt="Angular, React, Vue.js, Electron" />
+  <img src="https://skillicons.dev/icons?i=js,angular,react,vue,electron" alt="JavaScript, Angular, React, Vue.js, Electron" />
 </p>
 
 ### Delivery and Tools
