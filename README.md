@@ -3,17 +3,17 @@
 </h1>
 
 <h3 align="center">
-  Backend Engineer • DevOps • Infrastructure
+  Senior Backend Developer • PHP/Laravel • Agentic AI
 </h3>
 
 <p align="center">
-  I build backend systems, APIs and the infrastructure that runs them,
-  with a focus on clean architecture and smooth developer workflows.
+  I build backend services and APIs, mostly with PHP and Laravel,
+  and I develop with AI agents through a process that keeps their output tested and verifiable.
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&center=true&vCenter=true&width=900&lines=Backend+Engineer;DevOps+%26+Infrastructure;PHP+%7C+Laravel+%7C+TypeScript+%7C+NestJS;Docker+%7C+Linux+%7C+CI%2FCD;Python+Automation;AI+Agents+Builder"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&center=true&vCenter=true&width=900&lines=Senior+Backend+Developer;PHP+%7C+Laravel+%7C+TypeScript+%7C+NestJS;Agentic+AI+development;Test-driven+%7C+SOLID+%7C+Clean+Architecture;Refactoring+legacy+code"
     alt="Typing animation"
   />
 </p>
@@ -130,19 +130,18 @@ Node · Fastify · React · TypeScript · SQLite · llama.cpp, self-hosted with 
 
 ## 👨‍💻 About Me
 
-With over 8 years in the software industry, I've built deep, hands-on experience across the stack — from back-end development to infrastructure and DevOps. I thrive on optimizing development workflows and bridging the gap between code and operations to create smoother, smarter systems. ⚙️
+I've been building software for over 9 years, mostly on the backend with **PHP and Laravel**: REST APIs, queues and async processing, refactoring of legacy code, and architecture (SOLID, Clean Architecture, DDD where it makes sense). ⚙️
 
-I mainly work with **PHP, Laravel, TypeScript, NestJS and Python**.
-I use **Docker, Linux, Nginx and CI/CD pipelines** to ship and run applications in production.
+Lately I work a lot with **AI agents** (Claude Code) for development. I care less about speed and more about the process that makes their output verifiable and reliable: tests first, small reviewed changes, CI on every pull request. 🤖
 
-When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu-Jitsu practitioner 🥋 — a discipline that sharpens my focus, resilience and drive. Whether it's through technology or training, I'm always learning, pushing limits and staying curious about what's next.
+Outside of code I'm a black belt and instructor in Brazilian Jiu-Jitsu 🥋: a discipline that taught me consistency, attention to detail and learning from mistakes.
 
 - ⚙️ Backend development and REST API design
-- 🐳 Docker, Linux and containerized environments
-- 🚀 CI/CD pipelines and deployment automation
+- 🧱 Refactoring and upgrading legacy code (SOLID, design patterns)
+- 🤖 Agentic development and LLM integrations
+- 🧪 Test-driven development and static analysis
+- 📨 Queues and asynchronous processing
 - 🗄️ Database design and ORM integration
-- 🐍 Python automation and tooling
-- 🤖 AI tools and agent integrations
 - 🥋 Brazilian Jiu-Jitsu
 
 ---
@@ -152,19 +151,29 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
 ### Backend and Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nestjs,nodejs,python,bash" alt="Backend languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,ts,nestjs,nodejs,python" alt="PHP, Laravel, TypeScript, NestJS, Node.js, Python" />
 </p>
 
-### Databases
+Also Yii · Testing and quality with PHPUnit, Pest, PHPStan, Jest, Vitest and Cypress
+
+### Databases and Queues
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,prisma" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,sqlite,prisma" alt="MySQL, Redis, SQLite, Prisma" />
 </p>
 
-### DevOps and Tools
+Also Laravel Horizon for queues
+
+### Frontend, when the project needs it
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,vscode,postman" alt="DevOps and development tools" />
+  <img src="https://skillicons.dev/icons?i=angular,react,vue,electron" alt="Angular, React, Vue.js, Electron" />
+</p>
+
+### Delivery and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux" alt="Docker, GitHub Actions, Git, GitHub, Linux" />
 </p>
 
 ---
@@ -172,25 +181,22 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
 ## 🔨 What I Build
 
 - REST APIs and backend services
+- Refactoring and upgrades of legacy codebases
+- Queues, background jobs and async workflows
 - Authentication and authorization systems
-- Dockerized development and production environments
-- CI/CD pipelines and release automation
 - Database architectures and migrations
-- Administrative dashboards and internal tools
-- AI-powered tools and agents
-- Python scripts and developer tooling
+- Desktop apps with an embedded backend (Electron)
+- AI-assisted development workflows and LLM integrations
 
 ---
 
 ## 🚀 Currently Working On
 
+- 🐘 Backend services with PHP and Laravel at Fantaking Interactive
 - ⬇️ [Scia](https://github.com/m-bonanno/scia), an open-source download manager for Windows and Linux, on its way to v1.0.0
 - 📡 [Job Radar](https://github.com/m-bonanno/job-radar), job alerts for Italy with a local AI, on its way to an app you install with a double click
-- Backend services with TypeScript, NestJS and PostgreSQL
-- Docker-based deployment infrastructure
-- CI/CD automation and developer experience
-- AI agents and LLM integrations
-- Side projects and open-source experiments
+- 🥋 Budojo, a desktop app that runs the martial arts academy where I teach (Laravel, Angular, Electron)
+- 🤖 A reliable, test-driven workflow for developing with AI agents
 
 ---
 
