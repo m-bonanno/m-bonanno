@@ -112,6 +112,18 @@ Node · Fastify · React · TypeScript · SQLite · llama.cpp, self-hosted with 
       alt="Latest Job Radar release"
     />
   </a>
+  <a href="https://github.com/sponsors/m-bonanno">
+    <img
+      src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"
+      alt="Sponsor on GitHub"
+    />
+  </a>
+  <a href="https://ko-fi.com/notsosnake">
+    <img
+      src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"
+      alt="Support on Ko-fi"
+    />
+  </a>
 </p>
 
 ---
@@ -216,6 +228,12 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
     <img
       src="https://img.shields.io/badge/Sponsor_my_work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"
       alt="Sponsor my work on GitHub"
+    />
+  </a>
+  <a href="https://ko-fi.com/notsosnake">
+    <img
+      src="https://img.shields.io/badge/Buy_me_a_coffee_on_Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"
+      alt="Buy me a coffee on Ko-fi"
     />
   </a>
 </p>
