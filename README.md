@@ -214,7 +214,7 @@ Also Laravel Horizon for queues
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=m-bonanno&theme=tokyo-night&hide_border=true&area=true"
+    src="./profile/activity-graph.svg"
     alt="Matteo's contribution graph"
   />
 </p>
