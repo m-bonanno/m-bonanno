@@ -208,7 +208,7 @@ When I'm not engineering solutions, you'll find me on the mat as a Brazilian Jiu
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=m-bonanno&theme=tokyo-night&hide_border=true&area=true"
+    src="./profile/activity-graph.svg"
     alt="Matteo's contribution graph"
   />
 </p>
