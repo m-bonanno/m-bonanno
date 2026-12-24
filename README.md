@@ -106,6 +106,12 @@ Electron · Node · React · TypeScript, built test-first, with every change rev
 Node · Fastify · React · TypeScript · SQLite · llama.cpp, self-hosted with Docker, with every change reviewed and tested before it ships.
 
 <p align="center">
+  <a href="https://m-bonanno.github.io/job-radar/">
+    <img
+      src="https://img.shields.io/badge/demo-try_it-FF7F50?style=for-the-badge"
+      alt="Job Radar's page, with a demo in the browser"
+    />
+  </a>
   <a href="https://github.com/m-bonanno/job-radar/releases">
     <img
       src="https://img.shields.io/github/v/release/m-bonanno/job-radar?style=for-the-badge&label=release"
